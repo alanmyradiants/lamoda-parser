@@ -1,0 +1,8 @@
+
+# Секреты — никогда не коммитить
+.env
+.env.*
+!.env.example
+*.pem
+*service-account*.json
+credentials*.json
